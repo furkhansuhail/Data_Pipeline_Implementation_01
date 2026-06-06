@@ -1,0 +1,11 @@
+# Install everything once with:  pip install -r requirements.txt
+
+# Phase 0 (store + dashboard)
+streamlit
+pandas
+
+# Phase 2 (micro-batch) -- REST polling
+requests
+
+# Phase 3 (streaming) -- live websocket feed
+websocket-client
